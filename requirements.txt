@@ -1,0 +1,9 @@
+streamlit
+pandas
+numpy
+scikit-learn
+statsmodels>=0.14.1
+matplotlib
+plotly
+joblib
+xgboost
